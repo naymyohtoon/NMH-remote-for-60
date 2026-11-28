@@ -937,7 +937,7 @@ class _RemoteHomeScreenState extends State<RemoteHomeScreen>
                             children: [
                                                     ClipOval(
                         child: Image.network(
-                          'http://$_serverIp:$_serverPort/api/artist_photo?name=${Uri.encodeComponent(name)}',
+                          'http://$_pcIp:8080/api/artist_photo?name=${Uri.encodeComponent(name)}',
                           width: 52,
                           height: 52,
                           fit: BoxFit.cover,
