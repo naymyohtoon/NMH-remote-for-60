@@ -26,7 +26,7 @@ jobs:
         run: |
           if [ -f main.dart ]; then mv -f main.dart lib/main.dart; fi
           rm -rf android
-          flutter create --platforms=android --project-name nmh_karaoke_remote .
+          flutter create --platforms=android --project-name nmh_karaoke_remote_60 .
           python3 -c '
           p = "android/app/src/main/AndroidManifest.xml"
           s = open(p).read()
