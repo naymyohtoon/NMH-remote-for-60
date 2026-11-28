@@ -38,7 +38,7 @@ jobs:
           s = s.replace("<application", "<application android:usesCleartextTraffic=\"true\"", 1)
           open(p, "w").write(s)
           '
-          sed -i 's/android:label="[^"]*"/android:label="NMH Karaoke Remote"/g' android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:label="[^"]*"/android:label="NMH Karaoke Remote 60"/g' android/app/src/main/AndroidManifest.xml
           flutter pub get
           dart run flutter_launcher_icons
 
