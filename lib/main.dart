@@ -576,6 +576,14 @@ class _RemoteHomeScreenState extends State<RemoteHomeScreen>
                       fontSize: 12),
                 ),
               ),
+              const SizedBox(width: 6),
+              _topPillBtn(
+                icon: Icons.ondemand_video_rounded,
+                label: 'TV Video အပြည့်',
+                active: true,
+                accent: const Color(0xFF00F5D4),
+                onTap: () => _sendCommand({'action': 'TOGGLE_FULLSCREEN'}),
+              ),
             ] else
               const Spacer(),
             Text(
@@ -927,11 +935,19 @@ class _RemoteHomeScreenState extends State<RemoteHomeScreen>
                           child: Column(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              const Icon(
-                                Icons.person_rounded,
-                                size: 36,
-                                color: Color(0xFFFFD166),
-                              ),
+                                                    ClipOval(
+                        child: Image.network(
+                          'http://$_serverIp:$_serverPort/api/artist_photo?name=${Uri.encodeComponent(name)}',
+                          width: 52,
+                          height: 52,
+                          fit: BoxFit.cover,
+                          errorBuilder: (_, __, ___) => const Icon(
+                            Icons.person_rounded,
+                            size: 36,
+                            color: Color(0xFFFFD166),
+                          ),
+                        ),
+                      ),
                               const SizedBox(height: 6),
                               Padding(
                                 padding:
